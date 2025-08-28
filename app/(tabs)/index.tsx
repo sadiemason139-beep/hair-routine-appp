@@ -14,7 +14,7 @@ export default function HomeScreen() {
         <Image
           source={require('@/assets/images/partial-react-logo.png')}
           style={styles.reactLogo}
-        />        git config        git config
+        />                
       }>
       <><ThemedView style={styles.titleContainer}>
           <ThemedText>Welcome to the app for Curly Girlies 🎉</ThemedText>
