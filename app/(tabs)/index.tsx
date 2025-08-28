@@ -2,7 +2,8 @@ import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import * as Animatable from 'react-native-animatable';
 
-export default function HomeScreen({ }) {
+export default function HomeScreen({ navigation }: any) {
+
   return (
     <View style={styles.container}>
       {/* Animated welcome message */}
@@ -69,4 +70,5 @@ const styles = StyleSheet.create({
     color: '#fff',
   },
 });
+
 
